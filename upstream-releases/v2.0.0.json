@@ -1,0 +1,12 @@
+{
+  "release": "v2.0.0",
+  "published_at": "2026-12-16T16:30:33Z",
+  "url": "https://github.com/ChatbotXIO/ChatbotX/releases/tag/v2.0.0",
+  "commit": "ac3d5d403b139ba865069e265bfb3698324d25ba",
+  "images": {
+    "builder": "ghcr.io/chatbotxio/chatbotx-builder:2.0.0@sha256:d4a8c6c65e6cdd2e3c4bb0798b66f57a56d0c443b959f1931548694f1723bb31",
+    "worker": "ghcr.io/chatbotxio/chatbotx-worker:2.0.0@sha256:676f710800d91eb6b4fee887c0977aad5323246fdc2e66230e8e64be44ea91e2",
+    "realtime": "ghcr.io/chatbotxio/chatbotx-realtime:2.0.0@sha256:3746b5121ed8f55e4e105218050b541d818e56d94c35807b4e1df575a4b4b994",
+    "javascript-executor": "ghcr.io/chatbotxio/chatbotx-javascript-executor:2.0.0@sha256:8449103ebc099d05fde432466cd437f2c4cc423caf330344750083c37d0b53c2"
+  }
+}
